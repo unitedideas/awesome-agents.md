@@ -360,6 +360,7 @@ Real-world projects implementing AGENTS.md, AGENT.md, or CLAUDE.md for AI agent 
 - [hfblog/hfblog](https://github.com/AnswerDotAI/hfblog/blob/main/agents.md) - A blog repo demonstrating usage of `agents.md`. ![](https://img.shields.io/github/stars/AnswerDotAI/hfblog?style=social)
 - [sst/opencode](https://github.com/sst/opencode) - Issue/discussion on `AGENT.md` vs `AGENTS.md`, showing ecosystem early-stage. ![](https://img.shields.io/github/stars/sst/opencode?style=social)
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) - Discussion of adding support for `AGENTS.md`. ![](https://img.shields.io/github/stars/anthropics/claude-code?style=social)
+- [Bring Your AI](https://bringyour.ai/claude-code-to-codex) - Local-first Claude Code to Codex migration tool that keeps harness data local and moves portable rules, skills, MCP config, and validation notes. [AGENTS.md / CLAUDE.md guide](https://bringyour.ai/agents-md-claude-md)
 - [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) - CLI tool with 160+ ready-to-use AI agents, custom commands, MCPs, and complete project templates for Claude Code. [Browse templates](https://www.aitmpl.com/agents) ![](https://img.shields.io/github/stars/davila7/claude-code-templates?style=social)
 
 ## Contribute
