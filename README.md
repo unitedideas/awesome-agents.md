@@ -357,6 +357,7 @@ Real-world projects implementing AGENTS.md, AGENT.md, or CLAUDE.md for AI agent 
 - [drivly/agentic.md](https://github.com/drivly/agentic.md) - Define and visualize agents and workflows in Markdown/Mermaid. ![](https://img.shields.io/github/stars/drivly/agentic.md?style=social)
 - [attogram/agents](https://github.com/attogram/agents) - Contains `AGENTS.md`, plus human-persona and platform files; layered architecture. ![](https://img.shields.io/github/stars/attogram/agents?style=social)
 - [ChatTeach/Awesome-AI-Agents](https://github.com/ChatTeach/Awesome-AI-Agents) - A curated list of open-source AI agents; includes an `AGENTS.md`. ![](https://img.shields.io/github/stars/ChatTeach/Awesome-AI-Agents?style=social)
+- [Bring Your AI](https://bringyour.ai/claude-code-to-codex) - Local-first Claude Code to Codex migration tool that maps rules, skills, MCP config, and validation notes without uploading harness files.
 - [hfblog/hfblog](https://github.com/AnswerDotAI/hfblog/blob/main/agents.md) - A blog repo demonstrating usage of `agents.md`. ![](https://img.shields.io/github/stars/AnswerDotAI/hfblog?style=social)
 - [sst/opencode](https://github.com/sst/opencode) - Issue/discussion on `AGENT.md` vs `AGENTS.md`, showing ecosystem early-stage. ![](https://img.shields.io/github/stars/sst/opencode?style=social)
 - [anthropics/claude-code](https://github.com/anthropics/claude-code) - Discussion of adding support for `AGENTS.md`. ![](https://img.shields.io/github/stars/anthropics/claude-code?style=social)
