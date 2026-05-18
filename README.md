@@ -350,6 +350,7 @@ Real-world projects implementing AGENTS.md, AGENT.md, or CLAUDE.md for AI agent 
 
 ## Tooling & Services
 
+- [Bring Your AI](https://bringyour.ai/claude-code-to-codex) - Local-first Claude Code to Codex migration tool that maps CLAUDE.md guidance into AGENTS.md-era setups and records non-equivalent hooks, skills, MCP config, and session artifacts as validation notes.
 - [OpenAI/openai-agents-python](https://github.com/openai/openai-agents-python) - Official agents SDK from OpenAI. ![](https://img.shields.io/github/stars/openai/openai-agents-python?style=social)
 - [OpenBMB/RepoAgent](https://github.com/OpenBMB/RepoAgent) - Repository-level agent for documentation & repo understanding. ![](https://img.shields.io/github/stars/OpenBMB/RepoAgent?style=social)
 - [mitmedialab/MDAgents](https://github.com/mitmedialab/MDAgents) - Multi-agent system for medical reasoning and tasks. ![](https://img.shields.io/github/stars/mitmedialab/MDAgents?style=social)
